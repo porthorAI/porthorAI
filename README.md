@@ -8,7 +8,7 @@ Alles zum Produkt: **[porthor.de](https://porthor.de)**
 
 ## Download
 
-Die aktuelle Fassung liegt unter **[Releases](https://github.com/residentflow/porthor/releases/latest)**.
+Die aktuelle Fassung liegt unter **[Releases](https://github.com/porthor-app/porthor/releases/latest)**.
 Dort finden Sie die Installationsdatei für Ihre Plattform sowie die Liste der Änderungen.
 
 ## Was in diesem Repository liegt
